@@ -1,0 +1,4 @@
+,MAE (HU),PSNR (dB),SSIM
+One sample,44.8,32.40,0.939
+SD between seeds,0.10,0.021,0.0002
+Mean of all samples,42.7,32.72,0.942

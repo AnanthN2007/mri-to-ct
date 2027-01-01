@@ -1,0 +1,9 @@
+*.nii
+*.nii.gz
+*.npy
+*.npz
+*.pth
+*.pt
+*.zip
+*.log
+__pycache__/

@@ -1,0 +1,8 @@
+{
+ "epochs": 50,
+ "predicted_hours_for_full": 11.05,
+ "slices": 27883,
+ "patients": 180,
+ "batch": 32,
+ "gpu": "NVIDIA A100-PCIE-40GB"
+}

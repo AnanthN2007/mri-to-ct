@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+nibabel
+opencv-python-headless
+scikit-image
+pytorch-msssim
+TotalSegmentator
